@@ -1,8 +1,7 @@
-# React + Vite
+Project Description – E-Commerce Frontend (React.js)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a small E-Commerce frontend application developed using React.js, designed to demonstrate core e-commerce functionalities such as product listing, authentication, admin dashboard, and secure online payments.
 
-Currently, two official plugins are available:
+The application displays products including laptops, mobiles, and headphones with a clean and responsive user interface. It includes secure user authentication with signup and login functionality, along with role-based access control for Admin and Users.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+An Admin Dashboard is implemented to manage product visibility and monitor application data. Razorpay payment gateway integration is incorporated to enable secure online payments. The frontend communicates with a Spring Boot backend connected to a MySQL database for authentication and product data management.
